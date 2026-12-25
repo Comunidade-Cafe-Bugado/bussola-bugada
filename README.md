@@ -96,7 +96,7 @@ src/
   ui/                 componentes sem regra de negócio
   styles/             tokens.css (cores, espaços, fontes) e global.css
 e2e/                  testes de ponta a ponta
-scripts/              checagem do tamanho do JavaScript
+scripts/              checagem do tamanho do JavaScript e geração da imagem de prévia (og.jpg)
 docs/brand/           logo e mascote em alta resolução, fonte dos arquivos de public/brand
 ```
 
