@@ -30,4 +30,4 @@ função da Vercel para a IA.
 
 ## Git
 
-- Conventional Commits, um assunto por PR, nada direto na `main`
+- Conventional Commits, um assunto por PR, branch criada a partir da `develop`, nada direto na `develop` nem na `main`
