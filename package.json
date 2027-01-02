@@ -21,7 +21,7 @@
     "check:size": "node scripts/check-bundle-size.ts"
   },
   "dependencies": {
-    "@fontsource-variable/figtree": "^5.3.1",
+    "@fontsource-variable/figtree": "^6.0.0",
     "@fontsource-variable/jetbrains-mono": "^5.3.1",
     "@vercel/analytics": "~1.6.1",
     "react": "^19.3.1",
